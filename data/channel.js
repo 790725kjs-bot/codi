@@ -1,8 +1,43 @@
 // tools/build_channel_data.py 가 만든 파일. 직접 고치지 말 것.
 window.CODI_CHANNEL = {
- "updated": "2026-11-17",
- "count": 361,
+ "updated": "2026-11-26",
+ "count": 372,
  "deals": [
+  {
+   "id": "ZeQBagL2hfk",
+   "title": "무진장블프 때 챙기면 딱인 겨울아우터 브랜드 정리",
+   "date": "2026-11-25"
+  },
+  {
+   "id": "Yd7KATvsAbE",
+   "title": "무진장블프 때 챙기면 딱인 신발 브랜드 정리",
+   "date": "2026-11-24"
+  },
+  {
+   "id": "Wun0ws03h2Y",
+   "title": "한방에 끝내는 무신사 블프 총정리",
+   "date": "2026-11-23"
+  },
+  {
+   "id": "vXT1EUnQ9Do",
+   "title": "무진장 블프 때 챙겨줄 야무진 구두",
+   "date": "2026-11-22"
+  },
+  {
+   "id": "mlDE8skI37U",
+   "title": "무진장 겨울블프 핵심꿀템 먼저 보기 !",
+   "date": "2026-11-21"
+  },
+  {
+   "id": "HWJNfbJipT8",
+   "title": "무진장 겨울 블프 현명한 소비자 되기 ^^",
+   "date": "2026-11-20"
+  },
+  {
+   "id": "MZB8JZ8e3CA",
+   "title": "유행없이 무한 뽕뽑을 현시점 베스트픽 패딩 (feat. 블프할인율)",
+   "date": "2026-11-17"
+  },
   {
    "id": "BygXqhFlunU",
    "title": "블프급 저렴할 떄 챙겨줄 개이득아이템 5가지",
@@ -267,41 +302,6 @@ window.CODI_CHANNEL = {
    "id": "cFye4BzhMmc",
    "title": "봄에 입을 느좋 가성비 아이템 4가지 (feat. 아워데이즈 12%쿠폰)",
    "date": "2026-02-22"
-  },
-  {
-   "id": "L73rGXLQUFM",
-   "title": "🧧 무신사 설날빅세일 가성비 꿀템 9가지 추천 !!",
-   "date": "2026-02-17"
-  },
-  {
-   "id": "n-m_sDjnwNI",
-   "title": "곧 입을 느좋 봄 아이템 4가지 (feat. 키뮤어 설날세일)",
-   "date": "2026-02-13"
-  },
-  {
-   "id": "kucN8cfQstQ",
-   "title": "그냥 사면 되는 무신사 설날빅세일 꿀템 9가지 추천 !!",
-   "date": "2026-02-10"
-  },
-  {
-   "id": "PyVw1SDyOJY",
-   "title": "🧧 무신사 설날빅세일 꿀템 총정리 !!",
-   "date": "2026-02-09"
-  },
-  {
-   "id": "sLxwmS_XC3g",
-   "title": "무신사 설날빅세일 현명한 소비자 되기 ^^",
-   "date": "2026-02-06"
-  },
-  {
-   "id": "hFXpYcXsfXI",
-   "title": "봄까지 뽕뽑는 무탠다드 신상 니트류 5가지 추천 (feat 20% 쿠폰)",
-   "date": "2026-02-05"
-  },
-  {
-   "id": "8U031Zpw8QY",
-   "title": "따뜻해지면 입을 느낌 좋은 봄아이템 5가지 (feat. 알리스 20%쿠폰)",
-   "date": "2026-02-02"
   }
  ],
  "guides": [
@@ -728,6 +728,84 @@ window.CODI_CHANNEL = {
  ],
  "products": [
   {
+   "type": "denimshirt",
+   "name": "[젠플록스x웬즈데이오아시스] (크롭) 퓨어 코튼 웨스턴 데님 셔츠_3COLOR",
+   "id": "ZeQBagL2hfk",
+   "date": "2026-11-25"
+  },
+  {
+   "type": "jeans",
+   "name": "[젠플록스X아워데이즈] 세미 커브드 데님 팬츠 [5COLORS]",
+   "id": "ZeQBagL2hfk",
+   "date": "2026-11-25"
+  },
+  {
+   "type": "cardigan",
+   "name": "[젠플록스X수아레] 데일리 라운드 크롭 가디건 - 5 COLOR",
+   "id": "ZeQBagL2hfk",
+   "date": "2026-11-25"
+  },
+  {
+   "type": "knit",
+   "name": "[젠플록스 콜라보] 워셔블 컴포트 세미 크롭 헨리넥 니트_4COLOR",
+   "id": "WU34ZdKq5nI",
+   "date": "2026-11-23"
+  },
+  {
+   "type": "knit",
+   "name": "[젠플록스 콜라보] 워셔블 컴포트 세미 크롭 헨리넥 니트_5COLOR",
+   "id": "vXT1EUnQ9Do",
+   "date": "2026-11-22"
+  },
+  {
+   "type": "padding",
+   "name": "르아브 소프트 클라우드 라이트 미니멀 덕다운 패딩 (4col)",
+   "id": "HWJNfbJipT8",
+   "date": "2026-11-20"
+  },
+  {
+   "type": "chino",
+   "name": "[젠플록스X아워데이즈] 세미 커브드 치노 팬츠 [6COLORS]",
+   "id": "HWJNfbJipT8",
+   "date": "2026-11-20"
+  },
+  {
+   "type": "jeans",
+   "name": "데님은 유연제 처리를 해서 더 부드럽고 착용감이 좋으면서 핏도 촥 떨어짐. (무릎발사 안생기고, 이염 안됨)",
+   "id": "qZvt8OIiyC8",
+   "date": "2026-11-18"
+  },
+  {
+   "type": "chino",
+   "name": "치노는 코튼나일론 혼방으로 은은하게 윤기가 있어서 실용성(주름이 덜감)과 고급스러움은 한 스푼씩 더 챙김.",
+   "id": "qZvt8OIiyC8",
+   "date": "2026-11-18"
+  },
+  {
+   "type": "sweatpants",
+   "name": "스웻팬츠는 양면 코튼 원단으로 보들보들 부드러우면서 핏도 몸에 촥감기며 떨어짐. (밑단 스토퍼있고, 고무줄은 안쪽으로 달아서 깔끔하게 만듦.)",
+   "id": "qZvt8OIiyC8",
+   "date": "2026-11-18"
+  },
+  {
+   "type": "chino",
+   "name": "베이지 치노 - 차콜 치노 - 올리브 치노 - 네이비 치노 - 브라운 치노",
+   "id": "qZvt8OIiyC8",
+   "date": "2026-11-18"
+  },
+  {
+   "type": "jeans",
+   "name": "데님 블랙 - 딥블루 데님 -  미드블루 데님 - 라이트블루 - 스카이블루",
+   "id": "qZvt8OIiyC8",
+   "date": "2026-11-18"
+  },
+  {
+   "type": "jeans",
+   "name": "아워데이즈 세미 커브드 데님 팬츠 [5COLORS]",
+   "id": "MZB8JZ8e3CA",
+   "date": "2026-11-17"
+  },
+  {
    "type": "chino",
    "name": "[젠플록스X아워데이즈] 세미 커브드 치노/데님 팬츠 (11.16 추가 컬러)",
    "id": "JNrnF_pko_M",
@@ -792,12 +870,6 @@ window.CODI_CHANNEL = {
    "name": "[DIMITRI X 젠플록스] 모두의 캐시미어 발마칸 코트_2color",
    "id": "uWunQI2KA5c",
    "date": "2026-10-29"
-  },
-  {
-   "type": "knit",
-   "name": "[젠플록스 콜라보] 워셔블 컴포트 세미 크롭 헨리넥 니트_4COLOR",
-   "id": "7SQ4G5WM4XQ",
-   "date": "2026-10-28"
   },
   {
    "type": "coat",
@@ -912,18 +984,6 @@ window.CODI_CHANNEL = {
    "name": "10.18 출시예정 웬즈데이오아시스 콜라보 헨리넥 니트 4컬러 중 모카브라운 컬러입니다! (워셔블 + 크롭인데 2만원대로 출시 할인가 적용에정)",
    "id": "CkAtyp9R__8",
    "date": "2026-10-07"
-  },
-  {
-   "type": "denimshirt",
-   "name": "[젠플록스x웬즈데이오아시스] (크롭) 퓨어 코튼 웨스턴 데님 셔츠_3COLOR",
-   "id": "aqBWC6p99-g",
-   "date": "2026-10-04"
-  },
-  {
-   "type": "cardigan",
-   "name": "[젠플록스X수아레] 데일리 라운드 크롭 가디건 - 5 COLOR",
-   "id": "aqBWC6p99-g",
-   "date": "2026-10-04"
   },
   {
    "type": "padding",
@@ -1440,18 +1500,6 @@ window.CODI_CHANNEL = {
    "name": "아워데이즈 [젠플록스X아워데이즈] 세미 커브드 치노 팬츠 베이지",
    "id": "LzX-saXhOz4",
    "date": "2026-08-26"
-  },
-  {
-   "type": "jeans",
-   "name": "데님은 유연제 처리를 해서 더 부드럽고 착용감이 좋으면서 핏도 촥 떨어짐. (무릎발사 안생기고, 이염 안됨)",
-   "id": "U7oYMInuoNc",
-   "date": "2026-08-24"
-  },
-  {
-   "type": "chino",
-   "name": "치노는 코튼나일론 혼방으로 은은하게 윤기가 있어서 실용성(주름이 덜감)과 고급스러움은 한 스푼씩 더 챙김.",
-   "id": "U7oYMInuoNc",
-   "date": "2026-08-24"
   },
   {
    "type": "sweatpants",
