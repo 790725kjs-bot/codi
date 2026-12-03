@@ -1,8 +1,38 @@
 // tools/build_channel_data.py 가 만든 파일. 직접 고치지 말 것.
 window.CODI_CHANNEL = {
- "updated": "2026-11-26",
- "count": 372,
+ "updated": "2026-12-03",
+ "count": 378,
  "deals": [
+  {
+   "id": "2YkMDOqnWWk",
+   "title": "무진장 블프 끝나기 전에 챙겨야 하는 꿀템s",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "J6EQXSCGbyw",
+   "title": "블프 끝나기 전에 챙겨야 할 가성비 국밥 기본템 5가지",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "nxvjxZu0Zsk",
+   "title": "무진장 블프 이거 보시면 정리 끝.",
+   "date": "2026-11-30"
+  },
+  {
+   "id": "l2XagKOfE3Y",
+   "title": "무진장 블프 때 빼먹어주기 좋은 브랜드들",
+   "date": "2026-11-28"
+  },
+  {
+   "id": "JNcxwMjAqdE",
+   "title": "지금 챙기면 딱인 가성비 상의 브랜드 정리 (무진장 블프)",
+   "date": "2026-11-27"
+  },
+  {
+   "id": "6DV5FQzr1nA",
+   "title": "지금 챙기면 딱인 가성비 바지 브랜드 정리 (feat. 무진장 블프)",
+   "date": "2026-11-26"
+  },
   {
    "id": "ZeQBagL2hfk",
    "title": "무진장블프 때 챙기면 딱인 겨울아우터 브랜드 정리",
@@ -272,36 +302,6 @@ window.CODI_CHANNEL = {
    "id": "QbwwfTi-BlA",
    "title": "최소 50% 할인하는 히든 패밀리세일",
    "date": "2026-04-02"
-  },
-  {
-   "id": "owEOi_wZoAc",
-   "title": "겁나 저렴한데 퀄은 좋은 국밥 여름 상의 3가지 추천 (feat. 1만원 추가할인)",
-   "date": "2026-03-30"
-  },
-  {
-   "id": "W5sZKYQl1NA",
-   "title": "🌸 봄 남친룩에 활용할 느좋아이템 4가지 (feat 15% 쿠폰)",
-   "date": "2026-03-15"
-  },
-  {
-   "id": "t9IdQuldnzQ",
-   "title": "기본 60% 할인하는 히든 패밀리세일",
-   "date": "2026-03-13"
-  },
-  {
-   "id": "4khwP3ziYdE",
-   "title": "최소 60% 할인하는 히든 패밀리세일",
-   "date": "2026-02-26"
-  },
-  {
-   "id": "j2UyA10-pmc",
-   "title": "🧨 무탠다드 신상 시장파괴 아이템 4가지 (feat. 한정 20% 쿠폰)",
-   "date": "2026-02-24"
-  },
-  {
-   "id": "cFye4BzhMmc",
-   "title": "봄에 입을 느좋 가성비 아이템 4가지 (feat. 아워데이즈 12%쿠폰)",
-   "date": "2026-02-22"
   }
  ],
  "guides": [
@@ -728,22 +728,82 @@ window.CODI_CHANNEL = {
  ],
  "products": [
   {
+   "type": "knit",
+   "name": "웬즈데이오아시스 워셔블 컴포트 세미 크롭 헨리넥 니트_5COLOR",
+   "id": "2YkMDOqnWWk",
+   "date": "2026-12-02"
+  },
+  {
+   "type": "jeans",
+   "name": "아워데이즈 세미 커브드 데님 팬츠 [5COLORS]",
+   "id": "2YkMDOqnWWk",
+   "date": "2026-12-02"
+  },
+  {
+   "type": "denimshirt",
+   "name": "웬즈데이오아시스 크롭 데님 셔츠",
+   "id": "J6EQXSCGbyw",
+   "date": "2026-12-01"
+  },
+  {
+   "type": "coat",
+   "name": "디미트리블랙  모두의 캐시미어 발마칸 코트_2 COLOR",
+   "id": "nxvjxZu0Zsk",
+   "date": "2026-11-30"
+  },
+  {
+   "type": "cardigan",
+   "name": "수아레 데일리 라운드 크롭 가디건 - 5 COLOR",
+   "id": "nxvjxZu0Zsk",
+   "date": "2026-11-30"
+  },
+  {
+   "type": "coat",
+   "name": "디미트리블랙 © 모두의 캐시미어 발마칸 코트_2 COLOR",
+   "id": "l2XagKOfE3Y",
+   "date": "2026-11-28"
+  },
+  {
+   "type": "derby",
+   "name": "범용성 넓은 캐주얼 더비 찾으시면 이거 가시면 됩니다! : 가장 인기 많은 베스트셀러 상품",
+   "id": "l2XagKOfE3Y",
+   "date": "2026-11-28"
+  },
+  {
+   "type": "derby",
+   "name": "1의 구동화 버전 (가볍고, 발이 엄청 편함. 더비모양인데 스니커즈 보다 편함)",
+   "id": "l2XagKOfE3Y",
+   "date": "2026-11-28"
+  },
+  {
+   "type": "leather",
+   "name": "최종장급 아이템 찾으시면 이거 가시면 됨.",
+   "id": "l2XagKOfE3Y",
+   "date": "2026-11-28"
+  },
+  {
+   "type": "derby",
+   "name": "더비가 아니라 발등발등 이슈 있으면 불편할 수도 있지만 더 클래식한 맛",
+   "id": "l2XagKOfE3Y",
+   "date": "2026-11-28"
+  },
+  {
    "type": "denimshirt",
    "name": "[젠플록스x웬즈데이오아시스] (크롭) 퓨어 코튼 웨스턴 데님 셔츠_3COLOR",
-   "id": "ZeQBagL2hfk",
-   "date": "2026-11-25"
+   "id": "JNcxwMjAqdE",
+   "date": "2026-11-27"
   },
   {
    "type": "jeans",
    "name": "[젠플록스X아워데이즈] 세미 커브드 데님 팬츠 [5COLORS]",
-   "id": "ZeQBagL2hfk",
-   "date": "2026-11-25"
+   "id": "JNcxwMjAqdE",
+   "date": "2026-11-27"
   },
   {
    "type": "cardigan",
    "name": "[젠플록스X수아레] 데일리 라운드 크롭 가디건 - 5 COLOR",
-   "id": "ZeQBagL2hfk",
-   "date": "2026-11-25"
+   "id": "JNcxwMjAqdE",
+   "date": "2026-11-27"
   },
   {
    "type": "knit",
@@ -798,12 +858,6 @@ window.CODI_CHANNEL = {
    "name": "데님 블랙 - 딥블루 데님 -  미드블루 데님 - 라이트블루 - 스카이블루",
    "id": "qZvt8OIiyC8",
    "date": "2026-11-18"
-  },
-  {
-   "type": "jeans",
-   "name": "아워데이즈 세미 커브드 데님 팬츠 [5COLORS]",
-   "id": "MZB8JZ8e3CA",
-   "date": "2026-11-17"
   },
   {
    "type": "chino",
@@ -1420,12 +1474,6 @@ window.CODI_CHANNEL = {
   {
    "type": "derby",
    "name": "더 아이덴티티 프로젝트 카프스킨 어반 러그 더비 [블랙]",
-   "id": "COE0sNhxngg",
-   "date": "2026-09-01"
-  },
-  {
-   "type": "cardigan",
-   "name": "수아레 데일리 라운드 크롭 가디건 - 5 COLOR",
    "id": "COE0sNhxngg",
    "date": "2026-09-01"
   },
