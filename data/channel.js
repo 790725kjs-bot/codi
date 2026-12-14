@@ -1,8 +1,23 @@
 // tools/build_channel_data.py 가 만든 파일. 직접 고치지 말 것.
 window.CODI_CHANNEL = {
- "updated": "2026-12-03",
- "count": 378,
+ "updated": "2026-12-14",
+ "count": 384,
  "deals": [
+  {
+   "id": "UrHeEXUkj4o",
+   "title": "무신사 연말결산세일 꿀템 다털기",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "zya5-iJ9tFU",
+   "title": "임직원 프라이빗 세일 입장하는 법",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "oiPitgiqWCk",
+   "title": "2026년 겨울블프 잘산템 5가지 !",
+   "date": "2026-12-05"
+  },
   {
    "id": "2YkMDOqnWWk",
    "title": "무진장 블프 끝나기 전에 챙겨야 하는 꿀템s",
@@ -287,21 +302,6 @@ window.CODI_CHANNEL = {
    "id": "zJx1v8gFbEE",
    "title": "몰래 80%까지 세일하는 비밀 패밀리세일",
    "date": "2026-05-20"
-  },
-  {
-   "id": "wCVmCs_zUCg",
-   "title": "여름에 야무지게 입을 느좋 아이템 (feat. 드로우핏 16%쿠폰)",
-   "date": "2026-05-07"
-  },
-  {
-   "id": "hfMuLkoi1JU",
-   "title": "현시점 무신사 신발꿀템 11가지 !!",
-   "date": "2026-04-13"
-  },
-  {
-   "id": "QbwwfTi-BlA",
-   "title": "최소 50% 할인하는 히든 패밀리세일",
-   "date": "2026-04-02"
   }
  ],
  "guides": [
@@ -727,6 +727,24 @@ window.CODI_CHANNEL = {
   }
  ],
  "products": [
+  {
+   "type": "leather",
+   "name": "247시리즈 레더 트리밍 캐시미어 블랜드 하프 코트 CHARCOAL S",
+   "id": "UrHeEXUkj4o",
+   "date": "2026-12-12"
+  },
+  {
+   "type": "denimjacket",
+   "name": "애프터프레이 아틱 트러커 블루종 네이비 M",
+   "id": "_LjPaOLFxG8",
+   "date": "2026-12-09"
+  },
+  {
+   "type": "knit",
+   "name": "[젠플록스 콜라보] 워셔블 컴포트 세미 크롭 헨리넥 니트_5COLOR M",
+   "id": "_LjPaOLFxG8",
+   "date": "2026-12-09"
+  },
   {
    "type": "knit",
    "name": "웬즈데이오아시스 워셔블 컴포트 세미 크롭 헨리넥 니트_5COLOR",
