@@ -1,6 +1,6 @@
 // tools/build_basics.py 가 만든 파일. 직접 고치지 말 것.
 window.CODI_BASICS = {
- "updated": "2026-12-14",
+ "updated": "2026-12-23",
  "title": "기본템 총정리 : 30대 중반~40대 이상",
  "listUrl": "https://www.musinsa.com/curator/shop/dqugUZ?curationId=01KVQSM6MFV290MVY7NGCVF1R3",
  "guideUrl": "https://buttered-umbra-df5.notion.site/2026-3-0-388bbedf246a80c69a7cd7aeff8a2498",
@@ -18,7 +18,7 @@ window.CODI_BASICS = {
        "name": "Tompkins Loopwheeled Tubular Tee 4 Color",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20200617/1487679/1487679_17738107008359_500.jpg",
        "url": "https://www.musinsa.com/products/1487679?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XbHokKeSs",
-       "price": 29930,
+       "price": 34430,
        "normal": 45000,
        "soldOut": false
       },
@@ -141,7 +141,7 @@ window.CODI_BASICS = {
        "name": "[세미오버] 쿠반 오픈카라 린넨 셔츠 (화이트)",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20220603/2597096/2597096_1_500.jpg",
        "url": "https://www.musinsa.com/products/2597096?utm_term=01HZKHJFY76HP7QGKX96CFG5N3&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XYD7IOLGF",
-       "price": 160200,
+       "price": 178000,
        "normal": 178000,
        "soldOut": false
       }
@@ -260,7 +260,7 @@ window.CODI_BASICS = {
        "name": "Crest Denim S/S Over Shirt Washed Indigo",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20220524/2578510/2578510_17879012756769_500.jpg",
        "url": "https://www.musinsa.com/products/2578510?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XTeYzOCoW",
-       "price": 56400,
+       "price": 75200,
        "normal": 94000,
        "soldOut": false
       }
@@ -289,7 +289,7 @@ window.CODI_BASICS = {
        "name": "DEN0861 Selvedge Wide Fit (Mid Indigo)",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20210315/1844467/1844467_17182597173079_500.jpg",
        "url": "https://www.musinsa.com/products/1844467?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=Xsr0r504M",
-       "price": 94910,
+       "price": 80120,
        "normal": 126000,
        "soldOut": false
       },
@@ -307,7 +307,7 @@ window.CODI_BASICS = {
        "name": "40S SELVEDGE STRAIGHT PANTS_L.BLUE",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20250731/5283208/5283208_17860691264244_500.jpg",
        "url": "https://www.musinsa.com/products/5283208?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XtWB5nGZj",
-       "price": 126650,
+       "price": 134100,
        "normal": 149000,
        "soldOut": false
       }
@@ -327,10 +327,10 @@ window.CODI_BASICS = {
       },
       {
        "brand": "워크온바디오프",
-       "name": "[패션플래닛PICK] [사계절/기모] 레베 세미 와이드 원턱 슬랙스 (3color)",
+       "name": "[사계절/기모] 레베 세미 와이드 원턱 슬랙스 (3color)",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20250203/4750069/4750069_17895471637496_500.jpg",
        "url": "https://www.musinsa.com/products/4750069?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XpwsESUoJ",
-       "price": 36850,
+       "price": 46900,
        "normal": 67000,
        "soldOut": false
       },
@@ -368,10 +368,10 @@ window.CODI_BASICS = {
      "products": [
       {
        "brand": "워크온바디오프",
-       "name": "[패션플래닛PICK] [사계절/기모] 에즈 릴렉스 세미 와이드 데님 팬츠 (12color)",
+       "name": "[사계절/기모] 에즈 릴렉스 세미 와이드 데님 팬츠 (12color)",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20251111/5717317/5717317_17918569973877_500.jpg",
        "url": "https://www.musinsa.com/products/5717317?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=Xdum8tnOq",
-       "price": 31350,
+       "price": 39900,
        "normal": 57000,
        "soldOut": false
       },
@@ -491,7 +491,7 @@ window.CODI_BASICS = {
        "name": "뉴 러그 로퍼 R24H212 (홀스레더 블랙)",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20240117/3800064/3800064_17255275842427_500.jpg",
        "url": "https://www.musinsa.com/products/3800064?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XnPHEUS5g",
-       "price": 119000,
+       "price": 134100,
        "normal": 189000,
        "soldOut": false
       },
@@ -509,7 +509,7 @@ window.CODI_BASICS = {
        "name": "OVATE - 500 (a) / BLACK",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20230918/3568935/3568935_16995104812799_500.jpg",
        "url": "https://www.musinsa.com/products/3568935?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=Xp0Y7ZF1I",
-       "price": 173400,
+       "price": 221090,
        "normal": 289000,
        "soldOut": false
       }
@@ -532,7 +532,7 @@ window.CODI_BASICS = {
        "name": "보울러 스니커즈 R25M200 (워싱 블랙)",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20250124/4743478/4743478_17618745133342_500.jpg",
        "url": "https://www.musinsa.com/products/4743478?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XbI1UBLHf",
-       "price": 99000,
+       "price": 115200,
        "normal": 179000,
        "soldOut": false
       },
@@ -541,7 +541,7 @@ window.CODI_BASICS = {
        "name": "WEAKER - 833 (a) / BLACK",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20250625/5206545/5206545_17508319017853_500.jpg",
        "url": "https://www.musinsa.com/products/5206545?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=Xj7BPbDZj",
-       "price": 124740,
+       "price": 153090,
        "normal": 189000,
        "soldOut": false
       }
@@ -555,7 +555,7 @@ window.CODI_BASICS = {
        "name": "슈퍼스타 II - 블랙 / IH1612",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20260311/6114140/6114140_17732832564949_500.jpg",
        "url": "https://www.musinsa.com/products/6114140?utm_term=01HZKHJFY76HP7QGKX96CFG5N3&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XN3BVSWEN",
-       "price": 79990,
+       "price": 103990,
        "normal": 149000,
        "soldOut": false
       },
@@ -587,7 +587,7 @@ window.CODI_BASICS = {
        "name": "러그 더비 R26H920 / 홀스레더블랙",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20260304/6078106/6078106_17756459199850_500.jpg",
        "url": "https://www.musinsa.com/products/6078106?utm_term=01HZKHJFY76HP7QGKX96CFG5N3&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XL5P04N0R",
-       "price": 103000,
+       "price": 119700,
        "normal": 189000,
        "soldOut": false
       },
@@ -596,7 +596,7 @@ window.CODI_BASICS = {
        "name": "SHOWER - 808 (a) / BLACK",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20230504/3276429/3276429_17770163028829_500.jpg",
        "url": "https://www.musinsa.com/products/3276429?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=X8ltHLsiA",
-       "price": 173400,
+       "price": 221090,
        "normal": 289000,
        "soldOut": false
       },
@@ -666,7 +666,7 @@ window.CODI_BASICS = {
        "name": "피그먼트 다잉 반팔 티셔츠 컬렉션",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20240325/3986879/3986879_17760649463038_500.jpg",
        "url": "https://www.musinsa.com/products/3986879?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XEqIoOXDV",
-       "price": 54130,
+       "price": 55830,
        "normal": 78000,
        "soldOut": false
       },
@@ -698,7 +698,7 @@ window.CODI_BASICS = {
        "name": "워셔블 수피마 코튼 헨리 넥 반소매 니트 (5 colors)",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20260310/6104962/6104962_17961111342561_500.jpg",
        "url": "https://www.musinsa.com/products/6104962?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XB0936GkG",
-       "price": 44890,
+       "price": 47390,
        "normal": 49900,
        "soldOut": false
       },
@@ -750,7 +750,7 @@ window.CODI_BASICS = {
        "name": "와이드 치노 팬츠 [베이지]",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20190809/1115290/1115290_1_500.jpg",
        "url": "https://www.musinsa.com/products/1115290?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XAHbPv6Ya",
-       "price": 43890,
+       "price": 42990,
        "normal": 49900,
        "soldOut": false
       },
@@ -759,7 +759,7 @@ window.CODI_BASICS = {
        "name": "[패션플래닛X드로우핏] 세미 와이드 치노 팬츠 [6color]",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20250728/5275962/5275962_17564335392185_500.jpg",
        "url": "https://www.musinsa.com/products/5275962?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XLJIZeNLY",
-       "price": 46200,
+       "price": 59400,
        "normal": 66000,
        "soldOut": false
       },
@@ -768,7 +768,7 @@ window.CODI_BASICS = {
        "name": "OFFICER CHINO PANTS_KHAKI",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20230203/3060019/3060019_17706049086500_500.jpg",
        "url": "https://www.musinsa.com/products/3060019?utm_term=01HZKHJFY76HP7QGKX96CFG5N3&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XUM42B7E3",
-       "price": 86400,
+       "price": 97200,
        "normal": 108000,
        "soldOut": true
       }
@@ -787,21 +787,21 @@ window.CODI_BASICS = {
        "soldOut": false
       },
       {
-       "brand": "그라미치",
-       "name": "팬츠 Olive",
-       "img": "https://image.msscdn.net/thumbnails/images/goods_img/20180309/732698/732698_16807553592919_500.jpg",
-       "url": "https://www.musinsa.com/products/732698?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XGuNotBNU",
-       "price": 51600,
-       "normal": 129000,
-       "soldOut": false
-      },
-      {
        "brand": "브론슨",
        "name": "Vietnam War OG-107 Utility Fatigue Pants",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20250819/5339819/5339819_17818397844162_500.jpg",
        "url": "https://www.musinsa.com/products/5339819?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XxaFIsQm0",
        "price": 74970,
        "normal": 98000,
+       "soldOut": true
+      },
+      {
+       "brand": "그라미치",
+       "name": "팬츠 Olive",
+       "img": "https://image.msscdn.net/thumbnails/images/goods_img/20180309/732698/732698_16807553592919_500.jpg",
+       "url": "https://www.musinsa.com/products/732698?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XGuNotBNU",
+       "price": 51600,
+       "normal": 129000,
        "soldOut": true
       }
      ]
@@ -872,7 +872,7 @@ window.CODI_BASICS = {
        "name": "크리즈 스트라이프 크롭 HS 셔츠_BLACK STRIPE",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20260330/6221587/6221587_17752073190508_500.jpg",
        "url": "https://www.musinsa.com/products/6221587?utm_term=01HZKHJFY76HP7QGKX96CFG5N3&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X4MLUC5QF",
-       "price": 97120,
+       "price": 107910,
        "normal": 119900,
        "soldOut": false
       }
@@ -892,7 +892,7 @@ window.CODI_BASICS = {
        "name": "[시티 레저] CN 와이드 벨티드 파라슈트 팬츠 [블랙]",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20230712/3404705/3404705_17134029927665_500.jpg",
        "url": "https://www.musinsa.com/products/3404705?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=Xh9LzlkFj",
-       "price": 61490,
+       "price": 62990,
        "normal": 69900,
        "soldOut": false
       },
@@ -901,7 +901,7 @@ window.CODI_BASICS = {
        "name": "[시티 레저] CN 벨티드 유틸리티 팬츠 [블랙]",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20240620/4210131/4210131_17294816036943_500.jpg",
        "url": "https://www.musinsa.com/products/4210131?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XAQFkKeiT",
-       "price": 48890,
+       "price": 52990,
        "normal": 69900,
        "soldOut": false
       },
@@ -910,7 +910,7 @@ window.CODI_BASICS = {
        "name": "[시티 레저] CN 와이드 벨티드 파라슈트 팬츠 [그레이]",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20231215/3757179/3757179_17101165402246_500.jpg",
        "url": "https://www.musinsa.com/products/3757179?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XRTLHWHOb",
-       "price": 61490,
+       "price": 48890,
        "normal": 69900,
        "soldOut": false
       }
@@ -965,7 +965,7 @@ window.CODI_BASICS = {
        "name": "(공용) 재팬 FGL 팩터 쇼츠 6.0 - 팬텀 / FOA40881801N",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20260416/6319588/6319588_17791526503703_500.jpg",
        "url": "https://www.musinsa.com/products/6319588?utm_term=01HZKHJFY76HP7QGKX96CFG5N3&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=XJYNU6IM6",
-       "price": 138000,
+       "price": 109990,
        "normal": 138000,
        "soldOut": false
       },
@@ -1049,7 +1049,7 @@ window.CODI_BASICS = {
        "name": "SP1024 아이론스텝 부츠 풀그레인 레더 브라운",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20241024/4556124/4556124_17912686261812_500.png",
        "url": "https://www.musinsa.com/products/4556124?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XH4T60rO8",
-       "price": 139490,
+       "price": 152100,
        "normal": 189000,
        "soldOut": false
       },
@@ -1058,7 +1058,7 @@ window.CODI_BASICS = {
        "name": "UNIFORM Field Boots Beige",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20240827/4374891/4374891_17268131370968_500.jpg",
        "url": "https://www.musinsa.com/products/4374891?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XYEV8cZE7",
-       "price": 242100,
+       "price": 215200,
        "normal": 269000,
        "soldOut": false
       },
@@ -1067,7 +1067,7 @@ window.CODI_BASICS = {
        "name": "아이언 레인저 8111 - 앰버 하니스",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20240418/4066143/4066143_17134170116471_500.jpg",
        "url": "https://www.musinsa.com/products/4066143?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XtQ9Ovu2y",
-       "price": 538090,
+       "price": 538100,
        "normal": 598000,
        "soldOut": false
       }
@@ -1085,7 +1085,7 @@ window.CODI_BASICS = {
      "name": "더블 니트 원 턱 와이드 라운지 스웨트 팬츠 [미디엄 그레이]",
      "img": "https://image.msscdn.net/thumbnails/images/goods_img/20251218/5838000/5838000_17689722197592_500.jpg",
      "url": "https://www.musinsa.com/products/5838000?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=X8BJ6rGY6",
-     "price": 45900,
+     "price": 42190,
      "normal": 45900,
      "soldOut": false
     },
@@ -1094,7 +1094,7 @@ window.CODI_BASICS = {
      "name": "Deep One Tuck Sweat Pants [Black]",
      "img": "https://image.msscdn.net/thumbnails/images/goods_img/20200818/1551839/1551839_1_500.jpg",
      "url": "https://www.musinsa.com/products/1551839?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XbEmvhpJX",
-     "price": 23400,
+     "price": 35100,
      "normal": 39000,
      "soldOut": false
     },
@@ -1103,8 +1103,22 @@ window.CODI_BASICS = {
      "name": "Deep One Tuck Sweat Pants [Grey]",
      "img": "https://image.msscdn.net/thumbnails/images/goods_img/20200818/1551840/1551840_1_500.jpg",
      "url": "https://www.musinsa.com/products/1551840?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XcQPMImMT",
-     "price": 23400,
+     "price": 35100,
      "normal": 39000,
+     "soldOut": false
+    }
+   ]
+  },
+  {
+   "name": "레인부츠",
+   "products": [
+    {
+     "brand": "로맨틱무브",
+     "name": "포 시즌 첼시 레인부츠 R23M501 (블랙)",
+     "img": "https://image.msscdn.net/thumbnails/images/goods_img/20231108/3694945/3694945_16994115794473_500.jpg",
+     "url": "https://www.musinsa.com/products/3694945?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=Xj8gtcU5S",
+     "price": 85500,
+     "normal": 132000,
      "soldOut": false
     }
    ]
@@ -1120,20 +1134,6 @@ window.CODI_BASICS = {
      "price": 128000,
      "normal": 128000,
      "soldOut": false
-    }
-   ]
-  },
-  {
-   "name": "레인부츠",
-   "products": [
-    {
-     "brand": "로맨틱무브",
-     "name": "포 시즌 첼시 레인부츠 R23M501 (블랙)",
-     "img": "https://image.msscdn.net/thumbnails/images/goods_img/20231108/3694945/3694945_16994115794473_500.jpg",
-     "url": "https://www.musinsa.com/products/3694945?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=Xj8gtcU5S",
-     "price": 132000,
-     "normal": 132000,
-     "soldOut": true
     }
    ]
   }

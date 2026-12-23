@@ -1,8 +1,28 @@
 // tools/build_channel_data.py 가 만든 파일. 직접 고치지 말 것.
 window.CODI_CHANNEL = {
- "updated": "2026-12-14",
- "count": 384,
+ "updated": "2026-12-23",
+ "count": 391,
  "deals": [
+  {
+   "id": "LUKYyldT81I",
+   "title": "현시점 무탠다드 꿀템추천 24가지",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "ON-FoVKLZ9s",
+   "title": "블프보다 저렴한 무탠다드 시즌오프 꿀템 싹 털기",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "36371iJ_mwg",
+   "title": "무신사 결산세일 끝나기 전에 챙겨야할 무신사 꿀템 10가지",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "9-z2_LchezI",
+   "title": "결산세일 끝나기전에 빨리 봐야할 연말결산세일 꿀템 8가지",
+   "date": "2026-12-14"
+  },
   {
    "id": "UrHeEXUkj4o",
    "title": "무신사 연말결산세일 꿀템 다털기",
@@ -282,29 +302,19 @@ window.CODI_CHANNEL = {
    "id": "39eoofSiG9c",
    "title": "옷 저렴하게 사려면 보셔요 (29센치 블프)",
    "date": "2026-06-04"
-  },
-  {
-   "id": "qoJnSxMbOJ8",
-   "title": "무신사 블프보다 저렴한 29센치 블프 느좋템 (feat. 연중 최저가)",
-   "date": "2026-06-01"
-  },
-  {
-   "id": "xGhrxxKUHNM",
-   "title": "현시점 무신사 꿀템 4가지 추천 (feat. 20퍼 쿠폰)",
-   "date": "2026-05-27"
-  },
-  {
-   "id": "ZYpXWS2OpoY",
-   "title": "플랫폼&브랜드별 여름 빅세일 시기",
-   "date": "2026-05-21"
-  },
-  {
-   "id": "zJx1v8gFbEE",
-   "title": "몰래 80%까지 세일하는 비밀 패밀리세일",
-   "date": "2026-05-20"
   }
  ],
  "guides": [
+  {
+   "id": "CRi6JNtCVAs",
+   "title": "겨울아우터 컬러별 필승 하의조합 정리 !",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "5CWIpKypTwU",
+   "title": "입문자를 위한 블랙코트 겨울 하객룩 5가지",
+   "date": "2026-12-17"
+  },
   {
    "id": "yi_pH-khaKM",
    "title": "코디를 재밌게해줄 한끗다른 느좋템 4가지 (feat. 카네이테이)",
@@ -728,6 +738,150 @@ window.CODI_CHANNEL = {
  ],
  "products": [
   {
+   "type": "shirt",
+   "name": "세그먼트 체크 크롭 긴팔 셔츠",
+   "id": "CRi6JNtCVAs",
+   "date": "2026-12-21"
+  },
+  {
+   "type": "jeans",
+   "name": "헤시키아 셀비지 진 라이트 인디고 M",
+   "id": "CRi6JNtCVAs",
+   "date": "2026-12-21"
+  },
+  {
+   "type": "cardigan",
+   "name": "유니클로 x 니들스 플리스 오버사이즈 가디건 다크 그레이",
+   "id": "CRi6JNtCVAs",
+   "date": "2026-12-21"
+  },
+  {
+   "type": "fleece",
+   "name": "필루미네이트 스냅 하프 플리스 풀오버-5Color",
+   "id": "LUKYyldT81I",
+   "date": "2026-12-19"
+  },
+  {
+   "type": "fleece",
+   "name": "필루미네이트 슬릿 원 턱 와이드 플리스 팬츠-4Color S",
+   "id": "LUKYyldT81I",
+   "date": "2026-12-19"
+  },
+  {
+   "type": "shirt",
+   "name": "율러 라인 크롭 체크 셔츠 (그레이/블루) 1",
+   "id": "ON-FoVKLZ9s",
+   "date": "2026-12-18"
+  },
+  {
+   "type": "fleece",
+   "name": "필루미네이트 프리폼 플리스 집 업 자켓-3Color S",
+   "id": "ON-FoVKLZ9s",
+   "date": "2026-12-18"
+  },
+  {
+   "type": "knit",
+   "name": "더니트컴퍼니 파인 캐시미어 100 크루넥 블루",
+   "id": "5CWIpKypTwU",
+   "date": "2026-12-17"
+  },
+  {
+   "type": "coat",
+   "name": "디미트리블랙 모두의 캐시미어 발마칸 코트_2 COLOR",
+   "id": "5CWIpKypTwU",
+   "date": "2026-12-17"
+  },
+  {
+   "type": "jeans",
+   "name": "[젠플록스X아워데이즈] 세미 커브드 데님 팬츠 [3COLORS]",
+   "id": "5CWIpKypTwU",
+   "date": "2026-12-17"
+  },
+  {
+   "type": "wooljacket",
+   "name": "애프터프레이 리가즈 해링턴 블루종 차콜",
+   "id": "36371iJ_mwg",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "shirt",
+   "name": "율러 라인 크롭 체크 셔츠 (그레이/블루)",
+   "id": "36371iJ_mwg",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "knit",
+   "name": "얇트인데 정말 가격대비 퀄리티가 국밥스러운 친구임 평소 3.5 출시할인가 2.99 지금 2.65",
+   "id": "36371iJ_mwg",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "knit",
+   "name": "왜 가성비 국밥템이라고 말씀드리는 지 아래 설명글을 한번 읽어보시면 좋아요~",
+   "id": "36371iJ_mwg",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "padding",
+   "name": "코듀로이 원단의 가격대비 퀄이 이게 제일 나이스합니다,, 적당히 굵직하고 고급스럽",
+   "id": "36371iJ_mwg",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "coat",
+   "name": "이 가격대에서 낼수있는 최고 퀄이고 싱글이 특히 퀄 더 좋음,, 쿠폰쓰면 가격 더깎이는데 그냥 안사면 손해인수준의 가격이긴함.",
+   "id": "36371iJ_mwg",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "cardigan",
+   "name": "인세인개러지 INSANE WOOL ROUND KNIT CARDIGAN 1",
+   "id": "9-z2_LchezI",
+   "date": "2026-12-14"
+  },
+  {
+   "type": "shirt",
+   "name": "르아브 세그먼트 체크 크롭 긴팔 셔츠 M",
+   "id": "9-z2_LchezI",
+   "date": "2026-12-14"
+  },
+  {
+   "type": "padding",
+   "name": "아래 쿠폰 링크 통해서 3.5만원으로 챙기시면 블프보다 저렴하게 산거임 !!",
+   "id": "9-z2_LchezI",
+   "date": "2026-12-14"
+  },
+  {
+   "type": "longsleeve",
+   "name": "그냥 국밥 롱슬리브임. 평소보다 5천원 저렴",
+   "id": "9-z2_LchezI",
+   "date": "2026-12-14"
+  },
+  {
+   "type": "sweatshirt",
+   "name": "이거 3만원대 후반만 찍어도 엄청 추천히던건데 2만원대로 진입함...!",
+   "id": "9-z2_LchezI",
+   "date": "2026-12-14"
+  },
+  {
+   "type": "ma1",
+   "name": "보통 가성비 항공 점퍼들이 퀄리티가 상당히 떨어지는 경우가 많은데, 이거는 그래도 만듦새 괜찮음. 평소보다 20퍼 저렴",
+   "id": "9-z2_LchezI",
+   "date": "2026-12-14"
+  },
+  {
+   "type": "shirt",
+   "name": "퀄은 15만원 이상으로 팔리는 수준입니다 얘가 근데 지금 가격이? 3만원대.",
+   "id": "9-z2_LchezI",
+   "date": "2026-12-14"
+  },
+  {
+   "type": "cardigan",
+   "name": "울100가디건에 이정도 디테일 박고 이가격이면 진짜 가성비 미친거함.",
+   "id": "9-z2_LchezI",
+   "date": "2026-12-14"
+  },
+  {
    "type": "leather",
    "name": "247시리즈 레더 트리밍 캐시미어 블랜드 하프 코트 CHARCOAL S",
    "id": "UrHeEXUkj4o",
@@ -924,12 +1078,6 @@ window.CODI_CHANNEL = {
    "name": "[DIMITRI X 젠플록스] © 모두의 캐시미어 발마칸 코트_2 COLOR",
    "id": "ubmuYyd_1EQ",
    "date": "2026-10-31"
-  },
-  {
-   "type": "jeans",
-   "name": "[젠플록스X아워데이즈] 세미 커브드 데님 팬츠 [3COLORS]",
-   "id": "uWunQI2KA5c",
-   "date": "2026-10-29"
   },
   {
    "type": "tee",
@@ -1270,12 +1418,6 @@ window.CODI_CHANNEL = {
   {
    "type": "fishtail",
    "name": "프리즘웍스 VINCENT M1965 FISHTAIL PARKA 004 _ OLIVE",
-   "id": "0L_xbMtyzCs",
-   "date": "2026-09-16"
-  },
-  {
-   "type": "wooljacket",
-   "name": "애프터프레이 리가즈 해링턴 블루종 차콜",
    "id": "0L_xbMtyzCs",
    "date": "2026-09-16"
   },
