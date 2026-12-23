@@ -196,7 +196,7 @@ window.CODI_BASICS = {
        "name": "워셔블 케이블 반팔 니트 - 16 COLOR",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20240306/3927583/3927583_17791544001352_500.jpg",
        "url": "https://www.musinsa.com/products/3927583?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XUsiemi6W",
-       "price": 29500,
+       "price": 26550,
        "normal": 59000,
        "soldOut": false
       }
@@ -736,7 +736,7 @@ window.CODI_BASICS = {
        "name": "린넨 라이크 세미 와이드 밴딩 팬츠 - 10 COLOR",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20210428/1924274/1924274_17152551704806_500.jpg",
        "url": "https://www.musinsa.com/products/1924274?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=X8Ez6S0op",
-       "price": 29900,
+       "price": 28250,
        "normal": 33000,
        "soldOut": false
       }
@@ -750,7 +750,7 @@ window.CODI_BASICS = {
        "name": "와이드 치노 팬츠 [베이지]",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20190809/1115290/1115290_1_500.jpg",
        "url": "https://www.musinsa.com/products/1115290?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XAHbPv6Ya",
-       "price": 42990,
+       "price": 34890,
        "normal": 49900,
        "soldOut": false
       },
@@ -759,7 +759,7 @@ window.CODI_BASICS = {
        "name": "[패션플래닛X드로우핏] 세미 와이드 치노 팬츠 [6color]",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20250728/5275962/5275962_17564335392185_500.jpg",
        "url": "https://www.musinsa.com/products/5275962?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XLJIZeNLY",
-       "price": 59400,
+       "price": 52800,
        "normal": 66000,
        "soldOut": false
       },
@@ -872,7 +872,7 @@ window.CODI_BASICS = {
        "name": "크리즈 스트라이프 크롭 HS 셔츠_BLACK STRIPE",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20260330/6221587/6221587_17752073190508_500.jpg",
        "url": "https://www.musinsa.com/products/6221587?utm_term=01HZKHJFY76HP7QGKX96CFG5N3&utm_source=curator&utm_campaign=curator&utm_medium=if&utm_content=curator_curation_goodslink&source=X4MLUC5QF",
-       "price": 107910,
+       "price": 95920,
        "normal": 119900,
        "soldOut": false
       }
@@ -910,7 +910,7 @@ window.CODI_BASICS = {
        "name": "[시티 레저] CN 와이드 벨티드 파라슈트 팬츠 [그레이]",
        "img": "https://image.msscdn.net/thumbnails/images/goods_img/20231215/3757179/3757179_17101165402246_500.jpg",
        "url": "https://www.musinsa.com/products/3757179?utm_source=curator&utm_medium=if&utm_campaign=curator&utm_content=curator_curation_goodslink&utm_term=01HZKHJFY76HP7QGKX96CFG5N3&source=XRTLHWHOb",
-       "price": 48890,
+       "price": 60090,
        "normal": 69900,
        "soldOut": false
       }
